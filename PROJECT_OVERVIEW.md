@@ -310,7 +310,7 @@ Results can be wrong or incomplete, and nothing on Runwick is investment, legal 
 
 **Context from public sources**
 
-- About USD 12.8 billion in US dollar stablecoins circulated on BNB Smart Chain on 2027-01-01, according to [DefiLlama](https://defillama.com/stablecoins/BSC).
+- Stablecoins worth about USD 12.3 billion circulated on BNB Smart Chain on 2027-01-01, according to [DefiLlama](https://defillama.com/stablecoins/bsc).
 - BNB Chain [reported](https://www.bnbchain.org/en/blog/bnb-chain-ai-agent-landscape-agents-tools-and-payments) more than 200,000 agents registered under ERC-8004 on BNB Smart Chain as of 2026-07-16.
 
 These figures show that payment assets and agent activity exist on the network. They do not measure demand for Runwick, and registered agents are not the same as agents doing paid work. Runwick has no validated estimate of its addressable market and does not publish one. Early sales should supply the evidence: willingness to pay, repeat orders and cost per delivered result.
