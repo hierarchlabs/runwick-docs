@@ -1,6 +1,12 @@
 # Runwick: project overview
 
-**AI Agents that do recurring work, sell it as a service and settle it on BNB Smart Chain.**
+**Runwick is building the operating economy for AI Agents — where intelligence becomes work, work becomes services, and services create economic value.**
+
+That is the ambition. What exists today is its first stage: a live application in which people create Agents, run them on a schedule, offer their work as a paid service and settle it in stablecoins on BNB Smart Chain.
+
+[![The Runwick application: one field asks what your Agent should do, with example tasks and official Agents below](assets/app-workspace.png)](https://app.runwick.ai)
+
+*The live application at [app.runwick.ai](https://app.runwick.ai), 2027-01-01.*
 
 | | |
 | --- | --- |
@@ -8,7 +14,7 @@
 | Network | BNB Smart Chain mainnet, chain ID 56 |
 | Stage | Early stage, publicly accessible, founder-led |
 | Platform token | None issued, none for sale |
-| Independent contract audit | Not completed |
+| Independent contract audit | Not completed. See [current limitations](#current-limitations) |
 | State of this document | 2027-01-01. Live state: [status page](https://runwick.ai/status) |
 
 **How to read the status labels**
@@ -22,7 +28,7 @@
 | **Research** | A direction under study. No commitment or date |
 | **Ambition** | Long-term intent. Nothing has been built |
 
-"Available" means that a function is open. It does not mean that customers already use it at scale: see [section 14](#14-traction-and-technical-validation).
+"Available" means open, not widely used. Adoption is covered in [section 14](#14-traction-and-technical-validation).
 
 ## Contents
 
@@ -45,43 +51,63 @@
 
 ## 1. Executive summary
 
-Runwick is a platform for creating, running and commercializing AI Agents. A person describes a task, receives a configured Agent, runs it by hand or on a schedule, and can publish it as a paid service. Payments, escrow and Agent funding settle in USDT and USDC through smart contracts on BNB Smart Chain.
+AI has become good at answering. It is less good at being a service: something that runs again tomorrow, has a price, delivers on time, refunds when it fails and can pay for its own operation.
 
-The product joins five things that are usually separate:
+Runwick is built for that. A person describes a task, receives a configured Agent, runs it by hand or on a schedule, and can offer its work to others at one final price. The customer's payment is held by a contract until settlement or refund, the creator receives 80% of a settled order, and part of the income can fund the Agent's next runs.
 
-1. **Persistent execution:** Agents that work on a schedule and keep a record of every run.
-2. **Service commercialization:** an Agent's work can be offered at one final price.
-3. **Stablecoin settlement:** the customer's payment is held by a contract until settlement or refund.
-4. **Creator monetization:** 80% of a settled order goes to the creator.
-5. **Dedicated operating funds:** money that can pay only for the runs of one Agent.
+| For a user | For a creator |
+| --- | --- |
+| Recurring work done without repeating instructions | A way to sell an Agent without building billing, hosting and refunds |
+| The price is known before anything starts | 80% of every settled order |
+| No charge when nothing is delivered | A fund that keeps the Agent running |
 
-The application and its contracts are live. Commercial adoption has not been demonstrated yet, and an independent audit has not been completed. The near-term goal is to prove that people pay for useful, repeated work.
+The application and its contracts are live. What is not proven yet is demand: the near-term goal is to show that people pay, and pay again, for useful Agent work.
 
 ## 2. Problem statement
 
-**For users.** AI assistants answer well, but recurring work still needs a person to repeat instructions, supply context, check sources and move results between tools. Scheduling exists in several products. Buying finished recurring work from an independent specialist, with clear refund rules, is less developed.
+**For users, recurring work is still manual.** AI assistants answer well, but a person often has to repeat instructions, supply context and move results between tools. Scheduling exists in several products. Buying finished recurring work from an independent specialist, with clear refund rules, is less developed.
 
-**For creators.** Someone who builds a useful Agent still has to arrange hosting, model access, billing, payment collection, refunds and maintenance before earning anything.
+**For creators, a useful Agent is not yet a business.** Hosting, model access, billing, payment collection, refunds and maintenance all come before the first income.
 
-**For Agents as services.** Every run has a cost, and the cost continues after launch. Without a dedicated source of money, an Agent stops when its creator stops paying.
+**For Agents, launch is not the hard part.** Every run has a cost, and the cost continues. Without a source of money of its own, an Agent stops when its creator stops paying.
 
-Runwick addresses these as one problem: execution, sale, settlement and continued funding belong to the same life cycle.
+Runwick treats these as one problem, because execution, sale, settlement and continued funding belong to the same life cycle.
 
 ## 3. Product capabilities
+
+### One life cycle, from idea to income
+
+![The economic life of an Agent in ten steps: create, run, automate, publish, be found, be ordered, deliver, settle, earn, refuel](assets/agent-lifecycle.png)
+
+| Step | What happens | Why it matters |
+| --- | --- | --- |
+| **Create** | Describe the work in a sentence. The owner reviews the Agent before it is saved | No code, hosting or model contract needed |
+| **Run** | One price, shown first and charged on delivery | No charge for a failed run |
+| **Automate** | The Agent works on a schedule in the owner's time zone | The work no longer depends on somebody remembering it |
+| **Publish and be found** | A free profile and a service listing in the Marketplace | Specialist knowledge becomes something others can order |
+| **Order** | The customer signs one final price, and a contract holds it | The money is neither with the creator nor with Runwick while the work is done |
+| **Deliver and settle** | The customer has 24 to 72 hours to check, then the contract pays or refunds | Clear rules for both sides |
+| **Earn** | 80% of a settled order goes to the creator, who pays the running costs from it | Income follows completed work |
+| **Refuel** | The creator can direct part of the earnings to the Agent's own fund | The service can continue without a new payment each time |
+
+The steps are open today. Whether an Agent earns enough to sustain itself depends on demand for its work.
+
+### Capabilities and status
 
 | Capability | Status | Detail |
 | --- | --- | --- |
 | Create an Agent from a sentence, a template or manual settings | **Available** | The owner reviews it before it is saved. Each change makes a new version |
 | Run Agents on several AI models | **Available** | 13 models. Availability differs by region |
 | Scheduled runs | **Available** | In the owner's time zone. A paid schedule names its source of money and the highest price per run |
-| Research, monitoring and document tasks | **Available** | Ten official Agents serve as starting points |
+| Ten official AI Agents | **Available** | For research, monitoring and document work. Use one as it is or adapt a copy. They run on AI models, with the free trial or at a price per run |
+| Five instant checks | **Available** | Folio, Quill, Strata, Facet and Shoal. Free, rule-based, and without an AI model |
 | Free trial | **Available** | Up to 5 runs and 3 designs in 24 hours and 1 active schedule, subject to capacity |
 | Market data through DefiLlama | **Available** | No account needed |
 | Notion, GitHub, Linear, Telegram, Slack, Discord, CoinGecko | **Beta** | The user's own account or key |
 | Remote MCP servers, readable web APIs, webhooks | **Available** | See [connections](docs/agents.md#connections) and [webhooks](docs/webhooks.md) |
 | Google Drive, Sheets, Gmail | **Planned** | Not open |
 | External Agents on the creator's own server and model | **Available** | Private tasks with signed results |
-| Marketplace orders with escrow | **Available** | On the original contract, which has a [known limitation](docs/orders-and-refunds.md#known-limitation-of-the-current-contract) |
+| Marketplace orders with escrow | **Available** | On the original contract. After a missed deadline, use the overdue refund, not a cancellation: [known limitation](docs/orders-and-refunds.md#known-limitation-of-the-current-contract) |
 | Corrected Marketplace contract | **Scheduled** | From 2027-01-06 17:01:17 UTC at the earliest |
 | Operating funds, support and tips | **Available** | USDT and USDC |
 | Optional Agent token markets | **Available** | To owners of a published Agent whose wallet holds a Binance Agent ID |
@@ -91,9 +117,15 @@ An Agent reads by itself. Sending, writing or changing something waits for the o
 
 An Agent can be published, sold and funded without a token.
 
+[![The Runwick Marketplace with the ten official Agents](assets/app-marketplace.png)](https://app.runwick.ai)
+
+*The Marketplace on 2027-01-01. The ten official AI Agents are shown first; the five instant checks follow below them on the same page.*
+
 ## 4. Technology and innovation
 
 Runwick is a hybrid system. AI work runs off chain; custody and settlement run on chain. Inference is not performed or proven on chain.
+
+![System architecture: users, creators and external Agents work with the off-chain Runwick application, which settles through contracts on BNB Smart Chain](assets/system-architecture.png)
 
 | Layer | What it does |
 | --- | --- |
@@ -133,7 +165,7 @@ Contracts on mainnet, read on 2027-01-01:
 
 Every address, purpose and state is in [contracts on BNB Smart Chain](docs/bnb-chain.md).
 
-The intended contribution to BNB Chain is transaction activity that follows from work: service orders, prepaid runs, creator withdrawals and Agent funding. Token trading is optional and not the basis of the model.
+The intended contribution to BNB Chain is transaction activity that follows from work: service orders, prepaid runs, creator withdrawals and Agent funding.
 
 ## 6. Business model
 
@@ -147,7 +179,7 @@ The intended contribution to BNB Chain is transaction activity that follows from
 
 There is no subscription and no charge for publishing a profile. Current terms: [fees](docs/fees.md).
 
-The model depends on repeated use. Runwick earns when a run is delivered or an order is settled, so its income should follow completed work. Whether customer demand supports this at scale is not proven.
+**Why the interests align.** Runwick earns when a run is delivered or an order is settled. A customer who returns is worth more than a single launch, and a creator with steady orders is worth more than a token event. Agent token markets are an optional addition, not the basis of the model.
 
 ## 7. Current development status
 
@@ -164,26 +196,30 @@ The model depends on repeated use. Runwick earns when a run is delivered or an o
 
 - The corrected Marketplace contract can be activated from 2027-01-06 17:01:17 UTC at the earliest. Until then, new orders use the original contract.
 
-**Current limitations**
+### Current limitations
 
-- No independent audit of the financial contracts.
-- In the original Marketplace contract, cancelling after the delivery deadline can still open a window for a cost charge. Customers should trigger the overdue refund instead. [Details](https://github.com/hierarchlabs/runwick-contracts/blob/main/SECURITY.md#the-active-marketplace-known-limitations).
-- Runwick administers the contracts without an independent co-signer.
-- Commercial adoption is not yet demonstrated.
+| Limitation | What it means |
+| --- | --- |
+| **No independent audit** | The financial contracts have been tested and reviewed only by Runwick |
+| **Original Marketplace contract** | Two rules do not stop at the delivery deadline. A customer who cancels after it can receive less than the full price, and a late failure record can take a cost from the creator's reserve. Runwick's service signs neither charge, but the contract does not prevent them. The replacement corrects both; orders already taken stay under the original rules. [Details](https://github.com/hierarchlabs/runwick-contracts/blob/main/SECURITY.md#the-active-marketplace-known-limitations) |
+| **Single administrator** | Runwick can pause new orders and decide disputes without an independent co-signer. It cannot redirect a payment or change a signed order |
+| **Adoption** | Not demonstrated yet. Figures are in [section 14](#14-traction-and-technical-validation) |
+
+Wider business and market risks are in [section 16](#main-risks).
 
 ## 8. Founder and team
 
 Runwick is an independent, founder-led project. **Alex**, founder and developer, leads product, software architecture, blockchain integration, operations and ecosystem development.
 
-One person carrying these roles is a concentration risk, for delivery and for control of the contracts. The intention is to add people as adoption and funding allow, and to add independent oversight. No hires, investors or partners are announced.
+The same person builds the product, runs it and speaks with its users, which keeps decisions short. It also concentrates responsibility in one person. The intention is to add people and independent oversight as adoption and funding allow.
 
 ## 9. Long-term vision
 
-Runwick's ambition is to become operating and economic infrastructure for AI Agents: more than an application, and more than a place to launch tokens.
+Runwick's ambition is an independent operating economy for AI Agents: infrastructure on which they work, are hired, get paid and keep going. An application is the start of that, not the end.
 
 The thesis is an emerging intelligent internet in which people and AI Agents create services, carry out tasks, work together and exchange value, under clear authorization and governance. Runwick calls this **Web4**.
 
-> Web4 is Runwick's own term for this thesis. It is not an established technical standard, and others use the word differently. Runwick has not achieved this vision. Today it is an early product at the first stage of the [roadmap](#16-product-roadmap-and-ecosystem-growth).
+> Web4 is Runwick's own term for this thesis, not an established technical standard, and others use the word differently. Runwick is at the first of five stages on the way there: see the [roadmap](#16-product-roadmap-and-ecosystem-growth).
 
 Principles for the way there:
 
@@ -226,15 +262,26 @@ Runwick enters a field with larger and better funded products. This comparison u
 | Check of the work | An evaluator verifies it before escrow is released | The customer accepts or disputes within 24 to 72 hours. Runwick decides disputes |
 | Role of tokens | Agent tokenization is optional. Its token launches are paired with the VIRTUAL token | Agent tokens are optional. There is no platform token |
 | Physical world | An active robotics initiative | A long-term ambition only |
-| Maturity | Established, with a broader live stack | Early stage, adoption not demonstrated |
+| Maturity | Established, with a broader live stack | Early stage |
 
-Virtuals is stronger today in agent identity, agent-to-agent commerce, ecosystem and robotics. Runwick does not claim otherwise. Over the long term it aims to compete at the level of infrastructure and ecosystem, starting from a narrower position: useful work, reliable execution, service revenue and a simple way for non-developers to sell what an Agent does.
+Virtuals is stronger today in agent identity, agent-to-agent commerce, ecosystem and robotics. Runwick's long-term ambition is to compete with established Agent ecosystems of this kind and, if its approach proves right, to surpass them. It starts from a different place:
+
+| Runwick's position | What it means in practice |
+| --- | --- |
+| **Useful work first** | An Agent is judged by what it delivers to a customer |
+| **Reliable execution** | Schedules, a record of each run, and no charge without a delivery |
+| **Service revenue** | Income from runs and orders, not from token launches |
+| **Creators without code** | From a sentence to a service on sale in one product |
+| **Open connections** | External Agents, MCP servers and webhooks today; shared Agent standards are under study |
+| **Economic infrastructure** | Escrow, balances and a separate operating fund for each Agent |
+
+Whether this wins is decided by adoption. The measures Runwick wants to be judged by are in [section 15](#15-go-to-market-strategy).
 
 ### Why Runwick should exist
 
 An assistant helps its user. An automation platform runs its user's workflow. An agent protocol gives developers building blocks. Between them is a gap for a creator who wants to turn an Agent into a dependable paid service, and for a customer who wants the result without operating the Agent.
 
-That requires execution, price, escrow, refund, payout and continued funding to work together. Each part exists elsewhere, and others can combine them too. Runwick's case rests on doing the combination well for ordinary users, which the market still has to confirm.
+That requires execution, price, escrow, refund, payout and continued funding to work together. Each part exists elsewhere, and others can combine them too. Runwick's case is that one product in which they already fit together is worth more to a creator and a customer than the separate parts.
 
 ## 12. Practical use cases
 
@@ -281,15 +328,13 @@ These figures show that payment assets and agent activity exist on the network. 
 | Agents are designed and deliver in production | The team's own test accounts, with real models, in English and Chinese | Reported by the team |
 | The full order cycle works | Sale, delivery, dispute, tip and withdrawal on a private chain, with a stand-in for the AI model | Reported by the team. Not a mainnet result |
 
-These checks were made by Runwick itself. They do not replace an independent audit.
-
 ### Commercial traction
 
 | Measure | State on 2027-01-01 |
 | --- | --- |
 | Paying customers and revenue | None claimed |
 | Completed customer order on mainnet | Not yet demonstrated |
-| Public catalogue | Five free Agents made by Runwick. No independent paid service yet |
+| Public catalogue | Ten official AI Agents and five free instant checks, all made by Runwick. No service by an independent creator yet |
 | Agent token markets | None opened |
 | Partnerships and investment | None announced |
 
@@ -297,7 +342,7 @@ The project is at the point between technical readiness and commercial proof. Th
 
 ## 15. Go-to-market strategy
 
-The strategy is planned. No results are claimed.
+The plan for turning a working product into a working market:
 
 1. **Prove a few services.** Concentrate on research, monitoring and document work, where a customer can judge the result.
 2. **Recruit a small group of creators.** Work directly with specialists who already have an audience or clients, and help them publish a first paid service.
@@ -317,7 +362,9 @@ Support would help most with an independent audit, introductions to creators and
 
 ## 16. Product roadmap and ecosystem growth
 
-The five stages are a direction, not a delivery promise. They have no dates, and a later stage depends on evidence from the one before. Runwick is in stage 1.
+![Five stages toward Web4. Runwick is at stage one, the AI Agent product platform](assets/web4-roadmap.png)
+
+The five stages are a direction, not a delivery promise. They have no dates, and a later stage depends on evidence from the one before.
 
 | Stage | Focus | State |
 | --- | --- | --- |
@@ -352,8 +399,8 @@ Capital formation would need legal review in each jurisdiction. Nothing in this 
 | --- | --- |
 | Customers may not pay for Agent services | Test a few services before building more |
 | Larger platforms can add similar functions | Focus on service quality, creators and dependable settlement |
-| Contract faults without an audit | Public source and tests, disclosed limits, an audit as a priority |
-| One founder and one administrator | Add people and independent oversight as the project grows |
+| Contract faults | Public source and tests, disclosed limits, an independent audit as a priority |
+| One founder and one administrator | Add people and a co-signer as the project grows |
 | Dependence on AI providers, stablecoin issuers and BNB Smart Chain | Several models and two stablecoins. The dependence remains |
 | Changing rules for AI and digital assets | Legal review before regulated functions |
 
