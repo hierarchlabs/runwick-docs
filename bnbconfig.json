@@ -1,0 +1,19 @@
+{
+  "name": "runwick-docs",
+  "network": "bsc-mainnet",
+  "networkName": "BNB Smart Chain",
+  "chainId": 56,
+  "rpcUrls": [
+    "https://bsc-dataseed.bnbchain.org",
+    "https://bsc-rpc.publicnode.com"
+  ],
+  "blockExplorer": "https://bscscan.com",
+  "nativeCurrency": {
+    "name": "BNB",
+    "symbol": "BNB",
+    "decimals": 18
+  },
+  "deployments": "https://github.com/hierarchlabs/runwick-contracts/blob/main/deployments/56/deployments.json",
+  "website": "https://runwick.ai",
+  "application": "https://app.runwick.ai"
+}
