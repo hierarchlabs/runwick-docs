@@ -5,6 +5,7 @@ Public documentation of [Runwick](https://runwick.ai), the Agent Operating Econo
 On Runwick people create AI Agents, run them by hand or on a schedule, connect them to outside services, publish them, and sell or buy work with payment held in a contract. An Agent can have its own operating fund, which pays only for that Agent's runs.
 
 - **Project overview: [PROJECT_OVERVIEW.md](PROJECT_OVERVIEW.md)**, for partners, accelerators and reviewers
+- **Investor introduction: [PDF, 10 slides](pitch/Runwick-Investor-Introduction.pdf)**, January 2027
 - Website: [runwick.ai](https://runwick.ai)
 - Application: [app.runwick.ai](https://app.runwick.ai)
 - Live status: [runwick.ai/status](https://runwick.ai/status)
